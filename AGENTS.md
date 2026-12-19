@@ -4,16 +4,16 @@ This repository is the maintained `bitcoinRph` Agent Packaging Guide for creatin
 
 It is intentionally multi-agent:
 
-- Claude Code can use `CLAUDE.md` directly.
+- Claude Code reads `CLAUDE.md`, which points to `GUIDE.md`.
 - OpenAI Codex / Codex CLI should use this `AGENTS.md` file as the entry point.
 - Hermes Agent should use this file when the repo is the working directory and may also load its `startos-ai-service-packaging` skill.
-- OpenClaw should use this file or `CLAUDE.md`, depending on its workspace adapter.
+- OpenClaw should use this file or `GUIDE.md`, depending on its workspace adapter.
 
 ## Mandatory startup
 
-Before packaging, read `CLAUDE.md` in this repository. It is the canonical packaging reference and links to the detailed docs.
+Before packaging, read `GUIDE.md` in this repository. It is the canonical packaging reference and links to the detailed docs.
 
-If this file has been copied into a parent workspace and the guide is checked out as `ai-service-packaging/`, read `ai-service-packaging/CLAUDE.md` instead.
+If this file has been copied into a parent workspace and the guide is checked out as `ai-service-packaging/`, read `ai-service-packaging/GUIDE.md` instead.
 
 ## Scope
 
