@@ -27,12 +27,12 @@ Different agents discover instruction files differently. This repo supports all 
 
 | Agent/runtime | Entry point | How to use |
 |---|---|---|
-| Claude Code | `CLAUDE.md` / `ROOT_CLAUDE.md` | Copy `ROOT_CLAUDE.md` into a packaging workspace as `CLAUDE.md`, or open Claude Code inside this repo. |
+| Claude Code | `GUIDE.md` / `ROOT_CLAUDE.md` | Copy `ROOT_CLAUDE.md` into a packaging workspace as `CLAUDE.md`, or open Claude Code inside this repo. |
 | OpenAI Codex / Codex CLI | `AGENTS.md` | Copy `AGENTS.md` into the workspace root, or keep this repo checked out as `ai-service-packaging/`. |
 | Hermes Agent | `AGENTS.md` + Hermes skill | Run Hermes with this repo as context, or use the `startos-ai-service-packaging` skill distilled from these docs. |
-| OpenClaw | `AGENTS.md` / `CLAUDE.md` | Point the OpenClaw workspace at this repo or copy the root instruction file into the service workspace. |
+| OpenClaw | `AGENTS.md` / `GUIDE.md` | Point the OpenClaw workspace at this repo or copy the root instruction file into the service workspace. |
 
-All agent entry points route back to `CLAUDE.md`, which remains the full packaging reference.
+All agent entry points route back to `GUIDE.md`, the full packaging reference. The repo `CLAUDE.md` is a short pointer, so Claude Code sessions that only clone this repo do not load the whole guide.
 
 ## Recommended workspace layout
 
