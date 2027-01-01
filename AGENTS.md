@@ -36,7 +36,7 @@ Prefer repository GitHub Actions for `.s9pk` builds. Follow `github-actions.md` 
 
 Local builds are acceptable only when Docker, SquashFS tools, Node.js v22+, Make, `start-cli` and a packaging workspace are present and working.
 
-The package template and SDK are `@start9labs/start-sdk` 2.x. When the official guide in `<workspace>/start-technologies/projects/start-sdk/docs/src/` is present, read its `recipes.md` first; this repository is the short form.
+This guide was written for `@start9labs/start-sdk` 2.x, and the packages in this project now pin newer versions. Check `npm view @start9labs/start-sdk version` and the package's own `package.json` before you rely on a version-specific detail. When the official guide in `<workspace>/start-technologies/projects/start-sdk/docs/src/` is present, read its `recipes.md` first; this repository is the short form.
 
 ## Safety rules
 
